@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posturebuddy"
+version = "0.1.0"
+description = "PostureBuddy (坐姿助手): local-first posture reminder for a child watching TV."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+vision = [
+  "numpy>=1.26",
+  "opencv-python-headless>=4.9",
+  "mediapipe>=0.10.14",
+]
+dev = ["pytest>=8"]
+
+[project.scripts]
+posturebuddy = "posturebuddy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+posturebuddy = ["static/*", "assets/voices/*.mp3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

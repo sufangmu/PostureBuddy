@@ -1,0 +1,19 @@
+{
+  "name": "PostureBuddy（坐姿助手）",
+  "short_name": "坐姿助手",
+  "description": "PostureBuddy（坐姿助手）本地运行的儿童看电视坐姿语音提醒与记录管理界面",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#f5f1e8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
